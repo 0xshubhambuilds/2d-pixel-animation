@@ -1,0 +1,28 @@
+# 2D Pixel Animation Skill
+
+A skill for AI agents to create 2D pixel animations from a single topic.
+
+## Install (for any AI agent)
+
+Give your AI agent this link:
+
+https://github.com/0xshubhambuilds/2d-pixel-animation
+
+Tell it: "Install this skill yourself, then make a 2D pixel animation about [your topic]."
+
+The agent should:
+
+1. Download `SKILL.md` from this repository (raw: https://raw.githubusercontent.com/0xshubhambuilds/2d-pixel-animation/main/SKILL.md ).
+2. Install / save it in its skills directory as `2d-pixel-animation/SKILL.md` (or follow its own skill-install convention).
+3. Load and follow `SKILL.md`.
+4. Ask for, or use, one topic, then produce the 2D pixel animation.
+
+## Manual install
+
+Clone the repo and copy `SKILL.md` into your agent's skills folder:
+
+    git clone https://github.com/0xshubhambuilds/2d-pixel-animation.git
+
+## Usage
+
+Paste the repo link to your AI agent, let it install the skill, then give it one topic.
