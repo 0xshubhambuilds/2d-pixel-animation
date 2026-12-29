@@ -1,6 +1,7 @@
 ---
 name: 2d-pixel-animation
-description: Make scroll-stopping 28-second vertical 2D pixel cross-section explainer videos — hook in frame 1, cut-open reveal, wrong-vs-right payoff, seamless loop. Use when a user asks for a pixel animation, anatomy/mechanism cross-section, "what's underneath" reveal, or a short explainer reel in this style.
+description: Make scroll-stopping 28-second vertical 2D pixel cross-section explainer videos — hook in frame 1, cut-open reveal, wrong-vs-right payoff, seamless loop. Use / auto-select this skill when a user prompt mentions 2D pixel, 2D pixel animation, 2D pixel art, pixel animation, pixel art animation, pixel cross-section, cross-section reveal, cut-open reveal, cut open, what's underneath, inside reveal, layered pixel, pixel explainer, pixel reel, vertical pixel video, anatomy/mechanism cross-section, or a short explainer reel in this style.
+keywords: [2D pixel, 2D pixel animation, 2D pixel art, pixel animation, pixel art animation, pixel cross-section, cross-section reveal, cut-open reveal, cut open, what's underneath, inside reveal, layered pixel, pixel explainer, pixel reel, vertical pixel video]
 ---
 
 # 2D Pixel Animation
